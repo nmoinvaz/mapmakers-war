@@ -242,6 +242,8 @@ body[data-look="ink"][data-scheme="dark"] #end, body[data-look="ink"][data-schem
 /* The source's link is GitHub's mark alone, in a light grey on either paper, darker on hover. */
 #credit a.gh, #source a.gh { color: #b3b0a3; text-decoration: none; display: inline-flex; vertical-align: -2px; padding: 10px 2px; }
 #credit a.gh:hover, #source a.gh:hover { color: var(--ink, #1f1a16); }
+/* The build stamp on a line of its own under the credit, kept whole. */
+#credit .ver { display: block; }
 /* A newer build on the site, offered as a reload. It sits under the top bar, clear of the banner. */
 #update { position: absolute; z-index: 15; top: calc(96px + env(safe-area-inset-top, 0px)); left: 50%; transform: translateX(-50%); padding: 7px 16px; cursor: pointer;
   background: var(--paper-hi, #faf4e4); border: 1.5px solid var(--ink, #1f1a16); box-shadow: 2px 2px 0 rgba(31,26,22,.5); color: var(--ink, #1f1a16); font: 500 16px "Jost", "Futura", sans-serif; white-space: nowrap; }
