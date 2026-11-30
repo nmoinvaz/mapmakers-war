@@ -16,4 +16,4 @@ and how hard, and the room plays out once everyone is ready.
 From the repository's folder, build and run it locally with `pnpm run dev`, and build and deploy it with
 `pnpm run deploy`.
 
-x.com/nmnvzr · Opus 5.5
+github.com/nmoinvaz · Opus 5.5
