@@ -406,7 +406,7 @@ const Hud = (() => {
       state.mode = mode;
       if (mode.type === 'place') { state.ghost = null; moveGhost(); }
       view.classList.add('aiming');
-      showBanner(mode.type === 'place' ? `Place ${BUILDINGS[mode.kind].name} inside your border` : mode.type === 'launch' ? 'Pick a target for the missile' : `Pick a spot for ${POWERS[mode.name].name}`, true);
+      showBanner(mode.type === 'place' ? `Place ${BUILDINGS[mode.kind].name} inside your border` : mode.type === 'launch' ? 'Pick a target for the missile' : mode.type === 'amove' ? 'Attack-move: click a spot' : `Pick a spot for ${POWERS[mode.name].name}`, true);
     }
     function leave() {
       state.mode = null; state.attackMove = false;
@@ -811,7 +811,7 @@ const Hud = (() => {
       if (tabKey) { pickTab(tabKey); return; }
       const slot = { KeyQ: 0, KeyW: 1, KeyE: 2, KeyR: 3, KeyT: 4, KeyY: 5, KeyU: 6, KeyI: 7, KeyO: 8, BracketLeft: 9 }[k];
       if (slot !== undefined) { const c = LISTS[state.tab][slot]; if (c) camClick(c, e.shiftKey ? 5 : 1); return; }
-      if (k === 'KeyA') { if (orderIds().length) enter({ type: 'amove' }), showBanner('Attack-move: click a spot', true); return; }
+      if (k === 'KeyA') { if (orderIds().length) enter({ type: 'amove' }); return; }
       if (k === 'KeyS') { const ids = orderIds(); if (ids.length) game.order(s, t, { c: 'stop', ids }); return; }
       // D steps through the formations, Shift+D back.
       if (k === 'KeyD') {
