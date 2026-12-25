@@ -951,7 +951,7 @@ const Hud = (() => {
     };
     // The cover points the rules hold, one list a map, with a kind and the way each faces.
     const tacPoints = s => Rules.coverPoints(s.map);
-    const TAC_NAMES = { wall: 'hold the yard corner', bridge: 'hold the bridge end', ford: 'cover the ford', wood: 'lie in the tree line', rock: 'take cover at the rock', crest: 'overwatch from the crest' };
+    const TAC_NAMES = { wall: 'hold the yard corner', bridge: 'hold the bridge end', ford: 'cover the ford', wood: 'lie in the tree line', rock: 'take cover at the rock', crest: 'overwatch from the crest', trench: 'hold the trench' };
     function tacSymbol(kind, px, py, r, dir) {
       og.beginPath();
       if (kind === 'wall') { og.moveTo(px - r, py + r * 0.2); og.lineTo(px - r, py - r); og.lineTo(px + r * 0.2, py - r); }
